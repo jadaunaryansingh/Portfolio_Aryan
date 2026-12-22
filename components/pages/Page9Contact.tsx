@@ -153,59 +153,95 @@ export default function Page9Contact({ onNavigate }: { onNavigate?: (page: numbe
                 full-time roles in AI/ML Engineering, Full-Stack Development, and Agentic AI.
                 Immediately available. Based in Agra; open to remote and relocation.
               </p>
-              <div className="flex flex-wrap gap-3">
-                <a
-                  href="https://www.dropbox.com/scl/fi/19rtpo9km1pb5wqg4wga4/Aryan_Singh_Jadaun.pdf?rlkey=zcm0kc8ztt7bh09o0f0p6ngbx&st=ysuadumy&dl=0"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  id="download-resume"
-                  className="inline-block border-2 border-gold text-gold px-4 py-2 label-text text-xs font-bold hover:bg-gold hover:text-ink transition-colors"
-                >
-                  ⬇ DOWNLOAD RÉSUMÉ
-                </a>
-                <a
-                  href="https://freezing-pepper-94f.notion.site/Aryan-Singh-Jadaun-3776bf65d55880a19550e857237863a2?pvs=74"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  id="e-resume"
-                  className="inline-block border-2 border-gold text-gold px-4 py-2 label-text text-xs font-bold hover:bg-gold hover:text-ink transition-colors"
-                >
-                  ↗ VIEW E-RÉSUMÉ
-                </a>
-                <a
-                  href="https://freezing-pepper-94f.notion.site/ARYAN-SINGH-JADAUN-43e6bf65d5588022a46fc7357493e16f?pvs=74"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  id="fullstack-resume"
-                  className="inline-block border-2 border-gold text-gold px-4 py-2 label-text text-xs font-bold hover:bg-gold hover:text-ink transition-colors"
-                >
-                  ↗ FULL-STACK DEV RÉSUMÉ
-                </a>
-                <a
-                  href="https://freezing-pepper-94f.notion.site/ARYAN-SINGH-JADAUN-43e6bf65d558802dbd65ed69e4056bfb"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  id="flutter-resume"
-                  className="inline-block border-2 border-gold text-gold px-4 py-2 label-text text-xs font-bold hover:bg-gold hover:text-ink transition-colors"
-                >
-                  ↗ FLUTTER DEV RÉSUMÉ
-                </a>
-                <a
-                  href="mailto:aryansinghjadaun@gmail.com"
-                  id="email-cta"
-                  className="inline-block border-2 border-paper text-paper px-4 py-2 label-text text-xs font-bold hover:bg-paper hover:text-ink transition-colors"
-                >
-                  ✉ SEND EMAIL
-                </a>
-                <a
-                  href="https://wa.me/919837039028"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  id="whatsapp-cta"
-                  className="inline-block border-2 border-green-400 text-green-400 px-4 py-2 label-text text-xs font-bold hover:bg-green-400 hover:text-ink transition-colors"
-                >
-                  ✆ WHATSAPP
-                </a>
+              <div className="space-y-3">
+                <div>
+                  <p className="label-text text-[10px] text-gold tracking-widest mb-1.5 opacity-80">
+                    PDF RÉSUMÉS
+                  </p>
+                  <div className="flex flex-wrap gap-2">
+                    <a
+                      href="https://www.dropbox.com/scl/fi/19rtpo9km1pb5wqg4wga4/Aryan_Singh_Jadaun.pdf?rlkey=zcm0kc8ztt7bh09o0f0p6ngbx&st=ysuadumy&dl=0"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      id="download-resume"
+                      className="inline-block border-2 border-gold text-gold px-3.5 py-2 label-text text-xs font-bold hover:bg-gold hover:text-ink transition-colors"
+                    >
+                      ⬇ GENERAL / AIML PDF
+                    </a>
+                    <a
+                      href="/resumes/Aryan_Singh_Jadaun_Full_Stack_Resume.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      id="download-fullstack-pdf"
+                      className="inline-block border-2 border-gold text-gold px-3.5 py-2 label-text text-xs font-bold hover:bg-gold hover:text-ink transition-colors"
+                    >
+                      ⬇ FULL-STACK DEV PDF
+                    </a>
+                    <a
+                      href="/resumes/Aryan_Singh_Jadaun_Flutter_Developer_Resume.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      id="download-flutter-pdf"
+                      className="inline-block border-2 border-gold text-gold px-3.5 py-2 label-text text-xs font-bold hover:bg-gold hover:text-ink transition-colors"
+                    >
+                      ⬇ FLUTTER DEV PDF
+                    </a>
+                  </div>
+                </div>
+
+                <div>
+                  <p className="label-text text-[10px] text-gold tracking-widest mb-1.5 opacity-80">
+                    NOTION E-RÉSUMÉS
+                  </p>
+                  <div className="flex flex-wrap gap-2">
+                    <a
+                      href="https://freezing-pepper-94f.notion.site/Aryan-Singh-Jadaun-3776bf65d55880a19550e857237863a2?pvs=74"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      id="e-resume"
+                      className="inline-block border-2 border-gold text-gold px-3.5 py-2 label-text text-xs font-bold hover:bg-gold hover:text-ink transition-colors"
+                    >
+                      ↗ GENERAL E-RÉSUMÉ
+                    </a>
+                    <a
+                      href="https://freezing-pepper-94f.notion.site/ARYAN-SINGH-JADAUN-43e6bf65d5588022a46fc7357493e16f?pvs=74"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      id="fullstack-resume"
+                      className="inline-block border-2 border-gold text-gold px-3.5 py-2 label-text text-xs font-bold hover:bg-gold hover:text-ink transition-colors"
+                    >
+                      ↗ FULL-STACK E-RÉSUMÉ
+                    </a>
+                    <a
+                      href="https://freezing-pepper-94f.notion.site/ARYAN-SINGH-JADAUN-43e6bf65d558802dbd65ed69e4056bfb"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      id="flutter-resume"
+                      className="inline-block border-2 border-gold text-gold px-3.5 py-2 label-text text-xs font-bold hover:bg-gold hover:text-ink transition-colors"
+                    >
+                      ↗ FLUTTER E-RÉSUMÉ
+                    </a>
+                  </div>
+                </div>
+
+                <div className="flex flex-wrap gap-2 pt-1">
+                  <a
+                    href="mailto:aryansinghjadaun@gmail.com"
+                    id="email-cta"
+                    className="inline-block border-2 border-paper text-paper px-4 py-2 label-text text-xs font-bold hover:bg-paper hover:text-ink transition-colors"
+                  >
+                    ✉ SEND EMAIL
+                  </a>
+                  <a
+                    href="https://wa.me/919837039028"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    id="whatsapp-cta"
+                    className="inline-block border-2 border-green-400 text-green-400 px-4 py-2 label-text text-xs font-bold hover:bg-green-400 hover:text-ink transition-colors"
+                  >
+                    ✆ WHATSAPP
+                  </a>
+                </div>
               </div>
             </motion.div>
 
@@ -337,45 +373,67 @@ export default function Page9Contact({ onNavigate }: { onNavigate?: (page: numbe
             {/* Resume CTA sidebar */}
             <div className="border-2 border-gold p-4 text-center">
               <p className="label-text text-xs font-bold text-gold mb-2">── RÉSUMÉS ──</p>
-              <div className="flex flex-col gap-2">
+              <p className="label-text text-[10px] text-ink-faded tracking-widest mb-1.5">NOTION E-RÉSUMÉS</p>
+              <div className="flex flex-col gap-2 mb-3">
                 <a
                   href="https://freezing-pepper-94f.notion.site/Aryan-Singh-Jadaun-3776bf65d55880a19550e857237863a2?pvs=74"
                   target="_blank"
                   rel="noopener noreferrer"
                   id="e-resume-sidebar-link"
-                  className="block border-2 border-ink text-ink px-3 py-3 label-text text-xs font-bold hover:bg-ink hover:text-paper transition-colors"
+                  className="block border-2 border-ink text-ink px-3 py-2.5 label-text text-xs font-bold hover:bg-ink hover:text-paper transition-colors"
                 >
-                  ↗ VIEW E-RÉSUMÉ
+                  ↗ GENERAL E-RÉSUMÉ
                 </a>
                 <a
                   href="https://freezing-pepper-94f.notion.site/ARYAN-SINGH-JADAUN-43e6bf65d5588022a46fc7357493e16f?pvs=74"
                   target="_blank"
                   rel="noopener noreferrer"
                   id="fullstack-resume-sidebar-link"
-                  className="block border-2 border-ink text-ink px-3 py-3 label-text text-xs font-bold hover:bg-ink hover:text-paper transition-colors"
+                  className="block border-2 border-ink text-ink px-3 py-2.5 label-text text-xs font-bold hover:bg-ink hover:text-paper transition-colors"
                 >
-                  ↗ FULL-STACK DEV RÉSUMÉ
+                  ↗ FULL-STACK E-RÉSUMÉ
                 </a>
                 <a
                   href="https://freezing-pepper-94f.notion.site/ARYAN-SINGH-JADAUN-43e6bf65d558802dbd65ed69e4056bfb"
                   target="_blank"
                   rel="noopener noreferrer"
                   id="flutter-resume-sidebar-link"
-                  className="block border-2 border-ink text-ink px-3 py-3 label-text text-xs font-bold hover:bg-ink hover:text-paper transition-colors"
+                  className="block border-2 border-ink text-ink px-3 py-2.5 label-text text-xs font-bold hover:bg-ink hover:text-paper transition-colors"
                 >
-                  ↗ FLUTTER DEV RÉSUMÉ
+                  ↗ FLUTTER E-RÉSUMÉ
                 </a>
+              </div>
+              <p className="label-text text-[10px] text-ink-faded tracking-widest mb-1.5 pt-2 border-t border-ink border-opacity-20">PDF DOWNLOADS</p>
+              <div className="flex flex-col gap-2">
                 <a
                   href="https://www.dropbox.com/scl/fi/19rtpo9km1pb5wqg4wga4/Aryan_Singh_Jadaun.pdf?rlkey=zcm0kc8ztt7bh09o0f0p6ngbx&st=ysuadumy&dl=0"
                   target="_blank"
                   rel="noopener noreferrer"
                   id="resume-sidebar-link"
-                  className="block bg-ink text-paper px-3 py-3 label-text text-xs font-bold hover:bg-brown transition-colors"
+                  className="block bg-ink text-paper px-3 py-2.5 label-text text-xs font-bold hover:bg-brown transition-colors"
                 >
-                  ⬇ DOWNLOAD PDF
+                  ⬇ GENERAL / AIML PDF
+                </a>
+                <a
+                  href="/resumes/Aryan_Singh_Jadaun_Full_Stack_Resume.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  id="fullstack-pdf-sidebar-link"
+                  className="block bg-ink text-paper px-3 py-2.5 label-text text-xs font-bold hover:bg-brown transition-colors"
+                >
+                  ⬇ FULL-STACK DEV PDF
+                </a>
+                <a
+                  href="/resumes/Aryan_Singh_Jadaun_Flutter_Developer_Resume.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  id="flutter-pdf-sidebar-link"
+                  className="block bg-ink text-paper px-3 py-2.5 label-text text-xs font-bold hover:bg-brown transition-colors"
+                >
+                  ⬇ FLUTTER DEV PDF
                 </a>
               </div>
-              <p className="label-text text-xs text-ink-faded mt-3">Notion & Dropbox</p>
+              <p className="label-text text-xs text-ink-faded mt-3">Notion & Direct PDF</p>
             </div>
           </aside>
         </div>
