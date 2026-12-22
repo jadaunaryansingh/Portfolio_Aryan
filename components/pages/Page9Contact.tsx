@@ -173,6 +173,24 @@ export default function Page9Contact({ onNavigate }: { onNavigate?: (page: numbe
                   ↗ VIEW E-RÉSUMÉ
                 </a>
                 <a
+                  href="https://freezing-pepper-94f.notion.site/ARYAN-SINGH-JADAUN-43e6bf65d5588022a46fc7357493e16f?pvs=74"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  id="fullstack-resume"
+                  className="inline-block border-2 border-gold text-gold px-4 py-2 label-text text-xs font-bold hover:bg-gold hover:text-ink transition-colors"
+                >
+                  ↗ FULL-STACK DEV RÉSUMÉ
+                </a>
+                <a
+                  href="https://freezing-pepper-94f.notion.site/ARYAN-SINGH-JADAUN-43e6bf65d558802dbd65ed69e4056bfb"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  id="flutter-resume"
+                  className="inline-block border-2 border-gold text-gold px-4 py-2 label-text text-xs font-bold hover:bg-gold hover:text-ink transition-colors"
+                >
+                  ↗ FLUTTER DEV RÉSUMÉ
+                </a>
+                <a
                   href="mailto:aryansinghjadaun@gmail.com"
                   id="email-cta"
                   className="inline-block border-2 border-paper text-paper px-4 py-2 label-text text-xs font-bold hover:bg-paper hover:text-ink transition-colors"
@@ -318,7 +336,7 @@ export default function Page9Contact({ onNavigate }: { onNavigate?: (page: numbe
 
             {/* Resume CTA sidebar */}
             <div className="border-2 border-gold p-4 text-center">
-              <p className="label-text text-xs font-bold text-gold mb-2">── RÉSUMÉ ──</p>
+              <p className="label-text text-xs font-bold text-gold mb-2">── RÉSUMÉS ──</p>
               <div className="flex flex-col gap-2">
                 <a
                   href="https://freezing-pepper-94f.notion.site/Aryan-Singh-Jadaun-3776bf65d55880a19550e857237863a2?pvs=74"
@@ -330,6 +348,24 @@ export default function Page9Contact({ onNavigate }: { onNavigate?: (page: numbe
                   ↗ VIEW E-RÉSUMÉ
                 </a>
                 <a
+                  href="https://freezing-pepper-94f.notion.site/ARYAN-SINGH-JADAUN-43e6bf65d5588022a46fc7357493e16f?pvs=74"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  id="fullstack-resume-sidebar-link"
+                  className="block border-2 border-ink text-ink px-3 py-3 label-text text-xs font-bold hover:bg-ink hover:text-paper transition-colors"
+                >
+                  ↗ FULL-STACK DEV RÉSUMÉ
+                </a>
+                <a
+                  href="https://freezing-pepper-94f.notion.site/ARYAN-SINGH-JADAUN-43e6bf65d558802dbd65ed69e4056bfb"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  id="flutter-resume-sidebar-link"
+                  className="block border-2 border-ink text-ink px-3 py-3 label-text text-xs font-bold hover:bg-ink hover:text-paper transition-colors"
+                >
+                  ↗ FLUTTER DEV RÉSUMÉ
+                </a>
+                <a
                   href="https://www.dropbox.com/scl/fi/19rtpo9km1pb5wqg4wga4/Aryan_Singh_Jadaun.pdf?rlkey=zcm0kc8ztt7bh09o0f0p6ngbx&st=ysuadumy&dl=0"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -339,7 +375,7 @@ export default function Page9Contact({ onNavigate }: { onNavigate?: (page: numbe
                   ⬇ DOWNLOAD PDF
                 </a>
               </div>
-              <p className="label-text text-xs text-ink-faded mt-3">Notion & Google Drive</p>
+              <p className="label-text text-xs text-ink-faded mt-3">Notion & Dropbox</p>
             </div>
           </aside>
         </div>
