@@ -145,82 +145,80 @@ export default function Page9Contact({ onNavigate }: { onNavigate?: (page: numbe
                 className="ink-bleed mb-3"
                 style={{ fontFamily: "'Abril Fatface', cursive", fontSize: "clamp(1.3rem, 3vw, 1.8rem)", color: "#f5e9d4", lineHeight: 1.15 }}
               >
-                AIML Engineer Seeks Opportunities in AI/ML, Full-Stack & Agentic AI Development
+                AIML Engineer Seeks Opportunities in Full-Stack & Flutter Development
               </h3>
-              <p className="body-text text-sm mb-4" style={{ color: "#d4bc8a" }}>
+              <p className="body-text text-sm mb-3" style={{ color: "#d4bc8a" }}>
                 Aryan Singh Jadaun — GLA University AIML undergraduate, LinuxWorld Informatics
-                alumnus, and builder of 40+ live AI & system products — is actively seeking internships and
-                full-time roles in AI/ML Engineering, Full-Stack Development, and Agentic AI.
-                Immediately available. Based in Agra; open to remote and relocation.
+                alumnus, and builder of 40+ live AI, web & cross-platform products — is actively
+                seeking internships and full-time roles in both Full-Stack Development and Flutter
+                Development. Immediately available. Based in Agra; open to remote and relocation.
               </p>
-              <div className="space-y-3">
-                <div>
-                  <p className="label-text text-[10px] text-gold tracking-widest mb-1.5 opacity-80">
-                    PDF RÉSUMÉS
-                  </p>
-                  <div className="flex flex-wrap gap-2">
-                    <a
-                      href="https://www.dropbox.com/scl/fi/19rtpo9km1pb5wqg4wga4/Aryan_Singh_Jadaun.pdf?rlkey=zcm0kc8ztt7bh09o0f0p6ngbx&st=ysuadumy&dl=0"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      id="download-resume"
-                      className="inline-block border-2 border-gold text-gold px-3.5 py-2 label-text text-xs font-bold hover:bg-gold hover:text-ink transition-colors"
-                    >
-                      ⬇ GENERAL / AIML PDF
-                    </a>
-                    <a
-                      href="/resumes/Aryan_Singh_Jadaun_Full_Stack_Resume.pdf"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      id="download-fullstack-pdf"
-                      className="inline-block border-2 border-gold text-gold px-3.5 py-2 label-text text-xs font-bold hover:bg-gold hover:text-ink transition-colors"
-                    >
-                      ⬇ FULL-STACK DEV PDF
-                    </a>
-                    <a
-                      href="/resumes/Aryan_Singh_Jadaun_Flutter_Developer_Resume.pdf"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      id="download-flutter-pdf"
-                      className="inline-block border-2 border-gold text-gold px-3.5 py-2 label-text text-xs font-bold hover:bg-gold hover:text-ink transition-colors"
-                    >
-                      ⬇ FLUTTER DEV PDF
-                    </a>
+              <p className="body-text text-xs mb-4 italic border-l-2 border-gold pl-3" style={{ color: "#f5e9d4" }}>
+                Why two résumés? Because I am actively looking for opportunities across both
+                Full-Stack and Flutter engineering tracks, I maintain two role-specific résumés so
+                recruiters can immediately review the stack, experience, and projects most relevant
+                to their opening.
+              </p>
+              <div className="space-y-4">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  {/* Full-Stack Developer Track */}
+                  <div className="border border-gold border-opacity-50 p-3">
+                    <p className="label-text text-xs text-gold font-bold tracking-widest mb-1">
+                      FULL-STACK DEVELOPER
+                    </p>
+                    <p className="body-text text-[11px] mb-2.5" style={{ color: "#d4bc8a" }}>
+                      For Web, Backend, Cloud & AI/ML engineering roles
+                    </p>
+                    <div className="flex flex-wrap gap-2">
+                      <a
+                        href="/resumes/Aryan_Singh_Jadaun_Full_Stack_Resume.pdf"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        id="download-fullstack-pdf"
+                        className="inline-block border-2 border-gold text-gold px-3 py-1.5 label-text text-xs font-bold hover:bg-gold hover:text-ink transition-colors"
+                      >
+                        ⬇ PDF
+                      </a>
+                      <a
+                        href="https://freezing-pepper-94f.notion.site/ARYAN-SINGH-JADAUN-43e6bf65d5588022a46fc7357493e16f?pvs=74"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        id="fullstack-resume"
+                        className="inline-block border-2 border-gold text-gold px-3 py-1.5 label-text text-xs font-bold hover:bg-gold hover:text-ink transition-colors"
+                      >
+                        ↗ NOTION E-RÉSUMÉ
+                      </a>
+                    </div>
                   </div>
-                </div>
 
-                <div>
-                  <p className="label-text text-[10px] text-gold tracking-widest mb-1.5 opacity-80">
-                    NOTION E-RÉSUMÉS
-                  </p>
-                  <div className="flex flex-wrap gap-2">
-                    <a
-                      href="https://freezing-pepper-94f.notion.site/Aryan-Singh-Jadaun-3776bf65d55880a19550e857237863a2?pvs=74"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      id="e-resume"
-                      className="inline-block border-2 border-gold text-gold px-3.5 py-2 label-text text-xs font-bold hover:bg-gold hover:text-ink transition-colors"
-                    >
-                      ↗ GENERAL E-RÉSUMÉ
-                    </a>
-                    <a
-                      href="https://freezing-pepper-94f.notion.site/ARYAN-SINGH-JADAUN-43e6bf65d5588022a46fc7357493e16f?pvs=74"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      id="fullstack-resume"
-                      className="inline-block border-2 border-gold text-gold px-3.5 py-2 label-text text-xs font-bold hover:bg-gold hover:text-ink transition-colors"
-                    >
-                      ↗ FULL-STACK E-RÉSUMÉ
-                    </a>
-                    <a
-                      href="https://freezing-pepper-94f.notion.site/ARYAN-SINGH-JADAUN-43e6bf65d558802dbd65ed69e4056bfb"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      id="flutter-resume"
-                      className="inline-block border-2 border-gold text-gold px-3.5 py-2 label-text text-xs font-bold hover:bg-gold hover:text-ink transition-colors"
-                    >
-                      ↗ FLUTTER E-RÉSUMÉ
-                    </a>
+                  {/* Flutter Developer Track */}
+                  <div className="border border-gold border-opacity-50 p-3">
+                    <p className="label-text text-xs text-gold font-bold tracking-widest mb-1">
+                      FLUTTER DEVELOPER
+                    </p>
+                    <p className="body-text text-[11px] mb-2.5" style={{ color: "#d4bc8a" }}>
+                      For Mobile & Cross-Platform (Android, iOS, Desktop) roles
+                    </p>
+                    <div className="flex flex-wrap gap-2">
+                      <a
+                        href="/resumes/Aryan_Singh_Jadaun_Flutter_Developer_Resume.pdf"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        id="download-flutter-pdf"
+                        className="inline-block border-2 border-gold text-gold px-3 py-1.5 label-text text-xs font-bold hover:bg-gold hover:text-ink transition-colors"
+                      >
+                        ⬇ PDF
+                      </a>
+                      <a
+                        href="https://freezing-pepper-94f.notion.site/ARYAN-SINGH-JADAUN-43e6bf65d558802dbd65ed69e4056bfb"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        id="flutter-resume"
+                        className="inline-block border-2 border-gold text-gold px-3 py-1.5 label-text text-xs font-bold hover:bg-gold hover:text-ink transition-colors"
+                      >
+                        ↗ NOTION E-RÉSUMÉ
+                      </a>
+                    </div>
                   </div>
                 </div>
 
@@ -372,18 +370,16 @@ export default function Page9Contact({ onNavigate }: { onNavigate?: (page: numbe
 
             {/* Resume CTA sidebar */}
             <div className="border-2 border-gold p-4 text-center">
-              <p className="label-text text-xs font-bold text-gold mb-2">── RÉSUMÉS ──</p>
-              <p className="label-text text-[10px] text-ink-faded tracking-widest mb-1.5">NOTION E-RÉSUMÉS</p>
+              <p className="label-text text-xs font-bold text-gold mb-2">── ROLE-SPECIFIC RÉSUMÉS ──</p>
+              <p className="body-text text-xs text-ink-faded mb-3">
+                I am actively seeking opportunities in both Full-Stack and Flutter Development —
+                choose the résumé tailored to your role:
+              </p>
+
+              <p className="label-text text-[10px] text-ink font-bold tracking-widest mb-1.5">
+                FULL-STACK DEVELOPER
+              </p>
               <div className="flex flex-col gap-2 mb-3">
-                <a
-                  href="https://freezing-pepper-94f.notion.site/Aryan-Singh-Jadaun-3776bf65d55880a19550e857237863a2?pvs=74"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  id="e-resume-sidebar-link"
-                  className="block border-2 border-ink text-ink px-3 py-2.5 label-text text-xs font-bold hover:bg-ink hover:text-paper transition-colors"
-                >
-                  ↗ GENERAL E-RÉSUMÉ
-                </a>
                 <a
                   href="https://freezing-pepper-94f.notion.site/ARYAN-SINGH-JADAUN-43e6bf65d5588022a46fc7357493e16f?pvs=74"
                   target="_blank"
@@ -394,6 +390,21 @@ export default function Page9Contact({ onNavigate }: { onNavigate?: (page: numbe
                   ↗ FULL-STACK E-RÉSUMÉ
                 </a>
                 <a
+                  href="/resumes/Aryan_Singh_Jadaun_Full_Stack_Resume.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  id="fullstack-pdf-sidebar-link"
+                  className="block bg-ink text-paper px-3 py-2.5 label-text text-xs font-bold hover:bg-brown transition-colors"
+                >
+                  ⬇ FULL-STACK PDF
+                </a>
+              </div>
+
+              <p className="label-text text-[10px] text-ink font-bold tracking-widest mb-1.5 pt-2 border-t border-ink border-opacity-20">
+                FLUTTER DEVELOPER
+              </p>
+              <div className="flex flex-col gap-2">
+                <a
                   href="https://freezing-pepper-94f.notion.site/ARYAN-SINGH-JADAUN-43e6bf65d558802dbd65ed69e4056bfb"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -402,27 +413,6 @@ export default function Page9Contact({ onNavigate }: { onNavigate?: (page: numbe
                 >
                   ↗ FLUTTER E-RÉSUMÉ
                 </a>
-              </div>
-              <p className="label-text text-[10px] text-ink-faded tracking-widest mb-1.5 pt-2 border-t border-ink border-opacity-20">PDF DOWNLOADS</p>
-              <div className="flex flex-col gap-2">
-                <a
-                  href="https://www.dropbox.com/scl/fi/19rtpo9km1pb5wqg4wga4/Aryan_Singh_Jadaun.pdf?rlkey=zcm0kc8ztt7bh09o0f0p6ngbx&st=ysuadumy&dl=0"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  id="resume-sidebar-link"
-                  className="block bg-ink text-paper px-3 py-2.5 label-text text-xs font-bold hover:bg-brown transition-colors"
-                >
-                  ⬇ GENERAL / AIML PDF
-                </a>
-                <a
-                  href="/resumes/Aryan_Singh_Jadaun_Full_Stack_Resume.pdf"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  id="fullstack-pdf-sidebar-link"
-                  className="block bg-ink text-paper px-3 py-2.5 label-text text-xs font-bold hover:bg-brown transition-colors"
-                >
-                  ⬇ FULL-STACK DEV PDF
-                </a>
                 <a
                   href="/resumes/Aryan_Singh_Jadaun_Flutter_Developer_Resume.pdf"
                   target="_blank"
@@ -430,7 +420,7 @@ export default function Page9Contact({ onNavigate }: { onNavigate?: (page: numbe
                   id="flutter-pdf-sidebar-link"
                   className="block bg-ink text-paper px-3 py-2.5 label-text text-xs font-bold hover:bg-brown transition-colors"
                 >
-                  ⬇ FLUTTER DEV PDF
+                  ⬇ FLUTTER PDF
                 </a>
               </div>
               <p className="label-text text-xs text-ink-faded mt-3">Notion & Direct PDF</p>
