@@ -4,11 +4,11 @@ import NewspaperApp from "@/components/NewspaperApp";
 
 export const metadata: Metadata = {
   title: "The Developer Daily — Aryan Singh Jadaun | Full-Stack & Flutter Developer · AIML Engineer",
-  description: "Vintage newspaper-style portfolio of Aryan Singh Jadaun — Full-Stack Developer (React, FastAPI, Node.js), Flutter Developer (Android, iOS, Desktop), AIML Engineer, SIH 2026 Winner (1 of 480 teams), and 4x Microsoft Certified builder.",
-  keywords: ["Full-Stack Developer", "Flutter Developer", "AI Engineer", "FastAPI", "React", "LangGraph", "Portfolio", "Aryan Singh Jadaun"],
+  description: "Premium vintage newspaper-style portfolio of Aryan Singh Jadaun — Full-Stack Developer (React, FastAPI, Node.js), Flutter Developer, AIML Engineer, SIH 2026 Winner (1 of 480 teams), and 4x Microsoft Certified builder.",
+  keywords: ["Full-Stack Developer", "Flutter Developer", "AI Engineer", "FastAPI", "React", "Portfolio", "Aryan Singh Jadaun"],
   openGraph: {
     title: "The Developer Daily — Aryan Singh Jadaun",
-    description: "954 live portal users · ₹80K university funding · ₹50K Flutter app sold · SIH 2026 Winner (1 of 480 teams)",
+    description: "954 live portal users · ₹80K funding won · ₹50K Flutter app sold · SIH 2026 Winner (1 of 480 teams)",
     type: "website",
   },
 };

@@ -252,45 +252,42 @@ export default function Page8GitAnalysis({ onNavigate }: { onNavigate?: (page: n
   };
 
   return (
-    <article className="newspaper-page min-h-screen paper-aged grain-overlay pb-20">
+    <article className="newspaper-page min-h-screen paper-aged grain-overlay">
       <div className="max-w-7xl mx-auto px-4 py-6">
         {/* Header Banner */}
-        <div className="text-center mb-5">
-          <div className="flex items-center justify-between border-b border-ink pb-1 mb-2 text-[10px] label-text text-ink-faded">
-            <span>SECTION H · VERSION CONTROL INTELLIGENCE</span>
-            <span className="flex items-center gap-1.5 text-gold font-bold">
-              <span
-                className={`w-2 h-2 rounded-full animate-pulse inline-block ${
-                  status === "error" ? "bg-red-600" : status === "live" ? "bg-emerald-600" : "bg-amber-500"
-                }`}
-              />
+        <div className="text-center mb-4">
+          <div className="flex items-center justify-center gap-2 mb-1">
+            <span
+              className={`w-2 h-2 rounded-full animate-pulse ${
+                status === "error" ? "bg-red-600" : status === "live" ? "bg-emerald-600" : "bg-amber-500"
+              }`}
+            />
+            <span className="label-text text-xs text-gold font-bold tracking-widest uppercase">
               {status === "live"
                 ? "LIVE SYNCED WITH GITHUB"
                 : status === "error"
                 ? "GITHUB TEMPORARILY UNREACHABLE"
                 : "CONNECTING TO GITHUB…"}
             </span>
-            <span>@{USERNAME}</span>
           </div>
           <OrnateRule thick />
           <motion.h2
             className="headline-xl ink-bleed my-3"
-            initial={{ opacity: 0, y: -10 }}
-            whileInView={{ opacity: 1, y: 0 }}
+            initial={{ opacity: 0 }}
+            whileInView={{ opacity: 1 }}
             viewport={{ once: true }}
           >
-            The Git Dispatch &amp;
-            <br />
+            The Git Dispatch &<br />
             Live GitHub Analytics
           </motion.h2>
           <OrnateRule thick />
           <p className="label-text text-xs text-ink-faded mt-2 uppercase tracking-wider">
-            REAL-TIME REPOSITORY TELEMETRY · LIVE COMMIT STREAM · CONTRIBUTION MATRIX
+            VERSION CONTROL INTELLIGENCE · @{USERNAME} · REAL-TIME TELEMETRY
           </p>
         </div>
 
         {status === "error" && (
-          <div className="press-card p-3 mb-6 text-center">
+          <div className="border-2 border-ink p-3 mb-6 text-center bg-cream">
             <p className="label-text text-xs text-ink">
               Couldn&apos;t load live data from GitHub right now. Nothing is being faked — please retry in a moment, or{" "}
               <a href={PROFILE_URL} target="_blank" rel="noopener noreferrer" className="underline font-bold">
@@ -302,14 +299,14 @@ export default function Page8GitAnalysis({ onNavigate }: { onNavigate?: (page: n
 
         {/* Live Profile & KPI Grid */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-3 mb-6">
-          <div className="press-card p-3.5 text-center">
-            <span className="label-text text-[10px] text-ink-faded block uppercase">PUBLIC REPOSITORIES</span>
+          <div className="border border-ink p-3 text-center bg-cream">
+            <span className="label-text text-xs text-ink-faded block uppercase">PUBLIC REPOSITORIES</span>
             <span className="font-abril text-2xl text-ink block mt-1">{user ? user.public_repos : dash}</span>
-            <span className="label-text text-[10px] text-gold font-bold uppercase">FULL-STACK · FLUTTER · AI</span>
+            <span className="label-text text-[10px] text-gold font-bold uppercase">DEPLOYED AI &amp; DIGITAL SYSTEMS</span>
           </div>
 
-          <div className="press-card p-3.5 text-center">
-            <span className="label-text text-[10px] text-ink-faded block uppercase">PRIMARY LANGUAGE</span>
+          <div className="border border-ink p-3 text-center bg-cream">
+            <span className="label-text text-xs text-ink-faded block uppercase">PRIMARY LANGUAGE</span>
             <span className="font-abril text-2xl text-ink block mt-1">{topLang ? topLang.lang : dash}</span>
             <span className="label-text text-[10px] text-gold font-bold uppercase">
               {topLang ? `${topLang.pct}% OF REPOSITORIES` : "ACROSS ALL REPOSITORIES"}

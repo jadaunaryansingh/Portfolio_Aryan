@@ -614,7 +614,7 @@ function BlogCard({ blog }: { blog: typeof blogs[0] }) {
           <span
             className="label-text text-xs font-bold border border-ink px-2 py-0.5 hover:bg-ink hover:text-paper transition-colors"
           >
-            {blog.url.includes("notion.") ? "NOTION ↗" : "LINKEDIN ↗"}
+            {blog.url.includes("notion.com") || blog.url.includes("notion.so") ? "NOTION ↗" : "LINKEDIN ↗"}
           </span>
         </div>
       </div>
@@ -624,29 +624,27 @@ function BlogCard({ blog }: { blog: typeof blogs[0] }) {
 
 export default function Page8Blogs({ onNavigate }: { onNavigate?: (page: number) => void }) {
   return (
-    <article className="newspaper-page min-h-screen paper-aged grain-overlay pb-20">
+    <article className="newspaper-page min-h-screen paper-aged grain-overlay">
       <div className="max-w-7xl mx-auto px-4 py-6">
         {/* Header */}
-        <div className="text-center mb-5">
-          <div className="flex items-center justify-between border-b border-ink pb-1 mb-2 text-[10px] label-text text-ink-faded">
-            <span>SECTION I · THE EDITORIAL DESK</span>
-            <span className="text-gold font-bold">★ WEEKLY TECH COLUMNS &amp; ARCHITECTURE NOTES ★</span>
-            <span>LONG-FORM DISPATCHES</span>
-          </div>
+        <div className="text-center mb-4">
+          <span className="label-text text-xs text-gold font-bold tracking-widest">
+            THE BLOG DESK · TECH COLUMNS & INDUSTRY INSIGHTS
+          </span>
           <OrnateRule thick />
           <motion.h2
             className="headline-xl ink-bleed my-3"
-            initial={{ opacity: 0, y: -10 }}
-            whileInView={{ opacity: 1, y: 0 }}
+            initial={{ opacity: 0 }}
+            whileInView={{ opacity: 1 }}
             viewport={{ once: true }}
           >
             Weekly Columns
             <br />
-            &amp; Tech Blogs
+            & Tech Blogs
           </motion.h2>
           <OrnateRule thick />
           <p className="label-text text-xs text-ink-faded mt-2">
-            SYSTEMS ARCHITECTURE · CLOUDFLARE &amp; CLOUD INFRASTRUCTURE · DOCKER · LINUX · AI WORKFLOWS
+            DEV OPINIONS · CLOUD SYSTEMS ARCHITECTURES · ARTIFICIAL INTELLIGENCE · AGENTIC WORKFLOWS
           </p>
         </div>
 
@@ -677,7 +675,7 @@ export default function Page8Blogs({ onNavigate }: { onNavigate?: (page: number)
           </div>
 
           {/* Upcoming columns box on right */}
-          <div className="col-span-12 md:col-span-4 press-card p-4 flex flex-col justify-center">
+          <div className="col-span-12 md:col-span-4 border-2 border-ink p-4 bg-cream bg-opacity-40 flex flex-col justify-center">
             <span className="label-text text-[0.6rem] font-bold text-gold tracking-widest mb-2 block">
               ── UPCOMING TECH COLUMNS ──
             </span>
