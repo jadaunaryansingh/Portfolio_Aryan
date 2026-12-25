@@ -3,37 +3,39 @@
 @import "tailwindcss";
 
 @theme {
-  --color-paper: #f5e9d4;
-  --color-paper-dark: #e8d5b0;
-  --color-paper-darker: #d4bc8a;
-  --color-ink: #111111;
-  --color-ink-light: #2a2a2a;
-  --color-ink-faded: #4a4040;
-  --color-brown: #5c4b2d;
-  --color-brown-light: #7a6040;
-  --color-gold: #c9a227;
-  --color-gold-light: #e8c04a;
-  --color-gold-dark: #9a7a10;
-  --color-cream: #faf3e0;
-  --color-sepia: #704214;
+  --color-paper: #f6ecd9;
+  --color-paper-dark: #ead9b7;
+  --color-paper-darker: #d7c090;
+  --color-ink: #141210;
+  --color-ink-light: #2b2622;
+  --color-ink-faded: #52483f;
+  --color-brown: #5c492c;
+  --color-brown-light: #7c6340;
+  --color-gold: #b8891e;
+  --color-gold-light: #e0b649;
+  --color-gold-dark: #8a6410;
+  --color-crimson: #9b2226;
+  --color-cream: #fbf5e6;
+  --color-sepia: #6b4219;
 }
 
 /* =========================================
    ROOT VARIABLES
    ========================================= */
 :root {
-  --paper: #f5e9d4;
-  --paper-dark: #e8d5b0;
-  --paper-darker: #d4bc8a;
-  --ink: #111111;
-  --ink-light: #2a2a2a;
-  --ink-faded: #4a4040;
-  --brown: #5c4b2d;
-  --gold: #c9a227;
-  --gold-light: #e8c04a;
-  --cream: #faf3e0;
-  --sepia: #704214;
-  --shadow-dark: rgba(0, 0, 0, 0.5);
+  --paper: #f6ecd9;
+  --paper-dark: #ead9b7;
+  --paper-darker: #d7c090;
+  --ink: #141210;
+  --ink-light: #2b2622;
+  --ink-faded: #52483f;
+  --brown: #5c492c;
+  --gold: #b8891e;
+  --gold-light: #e0b649;
+  --crimson: #9b2226;
+  --cream: #fbf5e6;
+  --sepia: #6b4219;
+  --shadow-dark: rgba(20, 18, 16, 0.45);
   --column-gap: 1.5rem;
 }
 
@@ -515,24 +517,37 @@ body {
   background: var(--ink);
 }
 
+/* Editorial press-card elevation */
+.press-card {
+  background: var(--cream);
+  border: 2px solid var(--ink);
+  box-shadow: 4px 4px 0px var(--ink);
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.press-card:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0px var(--ink);
+}
+
 /* Certificate card */
 .cert-card {
   background: var(--cream);
   border: 2px solid var(--ink);
-  padding: 1rem;
+  padding: 1.1rem;
   position: relative;
-  transform: rotate(-1deg);
-  transition: transform 0.3s ease;
+  box-shadow: 4px 4px 0px rgba(20, 18, 16, 0.9);
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .cert-card:hover {
-  transform: rotate(0deg) scale(1.02);
+  transform: translate(-2px, -3px);
+  box-shadow: 7px 7px 0px rgba(20, 18, 16, 0.95);
 }
 
 .cert-card::after {
   content: '';
   position: absolute;
-  inset: 4px;
-  border: 1px dashed rgba(0,0,0,0.2);
+  inset: 5px;
+  border: 1px dashed rgba(20, 18, 16, 0.2);
   pointer-events: none;
 }

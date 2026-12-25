@@ -8,11 +8,10 @@ export default function VintageLoader({ onComplete }: { onComplete: () => void }
   const [step, setStep] = useState(0);
 
   const steps = [
-    "Warming up the printing press...",
-    "Mixing ink and paper...",
-    "Typesetting headlines...",
-    "Applying vintage filters...",
-    "The Developer Daily is ready.",
+    "Inking the broadsheet plates...",
+    "Typesetting latest 2026 dispatches...",
+    "Binding flagship editions...",
+    "The Developer Daily is off the press.",
   ];
 
   useEffect(() => {
@@ -20,93 +19,78 @@ export default function VintageLoader({ onComplete }: { onComplete: () => void }
       setProgress((prev) => {
         if (prev >= 100) {
           clearInterval(interval);
-          setTimeout(onComplete, 600);
+          setTimeout(onComplete, 280);
           return 100;
         }
-        return prev + 2;
+        return prev + 4;
       });
-    }, 40);
+    }, 28);
 
     return () => clearInterval(interval);
   }, [onComplete]);
 
   useEffect(() => {
     setStep(Math.floor((progress / 100) * (steps.length - 1)));
-  }, [progress]);
+  }, [progress, steps.length]);
 
   return (
     <motion.div
-      className="loading-screen grain-overlay"
+      className="loading-screen grain-overlay px-4"
       exit={{ opacity: 0, scale: 1.02 }}
-      transition={{ duration: 0.5 }}
+      transition={{ duration: 0.45 }}
     >
-      {/* Ink blot animation */}
-      <motion.div
-        className="w-3 h-3 rounded-full bg-paper mb-6"
-        animate={{
-          scale: [1, 1.5, 1, 0.8, 1],
-          opacity: [1, 0.7, 1],
-        }}
-        transition={{ duration: 1.5, repeat: Infinity }}
-      />
+      <div className="max-w-md w-full border-2 border-gold/50 p-8 text-center relative">
+        {/* Corner brass marks */}
+        <div className="absolute top-2 left-2 w-3 h-3 border-t-2 border-l-2 border-gold" />
+        <div className="absolute top-2 right-2 w-3 h-3 border-t-2 border-r-2 border-gold" />
+        <div className="absolute bottom-2 left-2 w-3 h-3 border-b-2 border-l-2 border-gold" />
+        <div className="absolute bottom-2 right-2 w-3 h-3 border-b-2 border-r-2 border-gold" />
 
-      {/* Title */}
-      <motion.div
-        className="text-center mb-8"
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ delay: 0.2 }}
-      >
-        <h1
-          className="text-paper ink-bleed"
+        <p className="label-text text-[10px] tracking-[0.25em] text-gold mb-3">
+          ★ COLLECTOR&apos;S EDITION · VOL. IV ★
+        </p>
+
+        <motion.h1
+          className="text-paper ink-bleed mb-2"
           style={{
             fontFamily: "'Abril Fatface', cursive",
-            fontSize: "clamp(2rem, 6vw, 3.5rem)",
-            letterSpacing: "0.08em",
+            fontSize: "clamp(1.8rem, 5vw, 3rem)",
+            letterSpacing: "0.06em",
+            lineHeight: 1.05,
           }}
+          initial={{ opacity: 0, y: 8 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.4 }}
         >
           The Developer Daily
-        </h1>
-        <p className="label-text text-xs tracking-widest mt-2" style={{ color: "#c9a227" }}>
-          ★ PREMIUM EDITION ★
-        </p>
-      </motion.div>
+        </motion.h1>
 
-      {/* Progress */}
-      <div className="w-64 mx-auto mb-4">
-        <div className="h-0.5 bg-paper opacity-20 relative">
+        <p className="font-playfair italic text-xs text-paper/70 mb-6">
+          Aryan Singh Jadaun · Full-Stack &amp; Flutter Engineer
+        </p>
+
+        {/* Progress Bar */}
+        <div className="w-full bg-paper/15 h-1.5 mb-3 overflow-hidden border border-gold/30">
           <motion.div
-            className="absolute inset-y-0 left-0 bg-gold"
+            className="h-full bg-gold"
             style={{ width: `${progress}%` }}
           />
         </div>
-      </div>
 
-      {/* Status text */}
-      <AnimatePresence mode="wait">
-        <motion.p
-          key={step}
-          className="label-text text-xs tracking-widest text-center"
-          style={{ color: "#c9a227", opacity: 0.8 }}
-          initial={{ opacity: 0, y: 5 }}
-          animate={{ opacity: 1, y: 0 }}
-          exit={{ opacity: 0, y: -5 }}
-          transition={{ duration: 0.3 }}
-        >
-          {steps[step]}
-        </motion.p>
-      </AnimatePresence>
-
-      {/* Rotating ink dots */}
-      <div className="flex gap-1.5 mt-6">
-        {[0, 1, 2, 3].map((i) => (
-          <motion.div
-            key={i}
-            className="w-1.5 h-1.5 rounded-full bg-gold"
-            animate={{ opacity: [0.2, 1, 0.2] }}
-            transition={{ duration: 1.2, delay: i * 0.2, repeat: Infinity }}
-          />
-        ))}
+        <div className="flex items-center justify-between text-[10px] label-text text-gold/90">
+          <AnimatePresence mode="wait">
+            <motion.span
+              key={step}
+              initial={{ opacity: 0, y: 4 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -4 }}
+              transition={{ duration: 0.2 }}
+            >
+              {steps[step]}
+            </motion.span>
+          </AnimatePresence>
+          <span className="font-mono font-bold">{progress}%</span>
+        </div>
       </div>
     </motion.div>
   );

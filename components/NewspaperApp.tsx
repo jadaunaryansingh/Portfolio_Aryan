@@ -6,7 +6,6 @@ import { usePathname, useRouter } from "next/navigation";
 import { routes, getPageIndex } from "@/lib/routes";
 import VintageLoader from "@/components/ui/VintageLoader";
 import PageNavigator from "@/components/ui/PageNavigator";
-
 import AIAssistant from "@/components/ui/AIAssistant";
 import Page1FrontCover from "@/components/pages/Page1FrontCover";
 import Page2About from "@/components/pages/Page2About";
@@ -289,6 +288,37 @@ export default function NewspaperApp() {
                     background: "linear-gradient(to right, rgba(0,0,0,0.08), transparent)",
                   }}
                 />
+                {/* Persistent Editorial Running Header on inner pages */}
+                {currentPage > 0 && (
+                  <div className="sticky top-0 z-30 bg-cream/95 backdrop-blur-sm border-b-2 border-ink no-swipe">
+                    <div className="max-w-7xl mx-auto px-4 py-2 flex items-center justify-between gap-3">
+                      <button
+                        onClick={() => navigateTo(0)}
+                        className="font-abril text-sm sm:text-base text-ink tracking-wide hover:text-gold transition-colors cursor-pointer shrink-0"
+                      >
+                        The Developer Daily
+                      </button>
+                      <div className="flex items-center gap-1 overflow-x-auto scrollbar-none">
+                        {pages.map((p, idx) => (
+                          <button
+                            key={p.name}
+                            onClick={() => navigateTo(idx)}
+                            className={`px-2 py-1 label-text text-[10px] font-bold shrink-0 transition-colors cursor-pointer ${
+                              currentPage === idx
+                                ? "bg-ink text-paper"
+                                : "text-ink-faded hover:text-ink hover:bg-paper-dark"
+                            }`}
+                          >
+                            {p.name === "SIH Hackathon 2026" ? "SIH 2026" : p.name}
+                          </button>
+                        ))}
+                      </div>
+                      <span className="hidden lg:inline label-text text-[10px] font-bold text-gold shrink-0">
+                        PAGE {String(currentPage + 1).padStart(2, "0")} OF {pages.length}
+                      </span>
+                    </div>
+                  </div>
+                )}
                 <CurrentPage onNavigate={navigateTo} />
               </motion.div>
             </AnimatePresence>
