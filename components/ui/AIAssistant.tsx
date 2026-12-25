@@ -14,8 +14,8 @@ const knowledgeBase: Record<string, string> = {
   "education": "Aryan studies B.Tech in Computer Science & Engineering (AI & ML) at GLA University, Mathura (2024–2028). He completed Class X at St. Peter's College, Agra (2021) and Class XII at RCS Memorial Sr. Secondary School, Agra (2023).",
   "experience": "Aryan has completed internships as a Full Stack Developer Intern at GLA University (GLAPMS/Procksi, 954 students, ₹80K funding), Android App Developer Intern at RightAds Digital Pvt. Ltd. (built SolarPro Flutter app sold for ₹50K), Agentic AI & Cloud Intern at LinuxWorld Informatics (53 automation modules, CI/CD & Docker), and AI Web Development Intern at InAmigos Foundation.",
   "projects": "Aryan's 3 flagship résumé projects are: 📋 Procksi (GLAPMS — ₹80K funded, 954 live students at procksi.in), ☀️ SolarPro (Flutter Android app sold for ₹50K), and 🏆 VaaniSetu (SIH 2026 winning offline Hindi–Santali ONNX voice bridge, 1 of 480 teams). Plus KrugerX Browser, CareLink, CAB-I-NET, NeuralFlow AI, Fashion MNIST, and 35+ more repos.",
-  "solarpro": "SolarPro is a production Flutter Android app (Firebase, Supabase) built by Aryan at RightAds Digital Pvt. Ltd. and sold to the client for ₹50K. It digitizes lead tracking, customer onboarding, payment verification, and workforce management across 4 user roles.",
-  "vaanisetu": "VaaniSetu is Aryan's SIH 2026 winning project (1st Prize out of 480 teams, Team EKATRA). As Sole Flutter Developer, Aryan built an offline Hindi–Santali voice bridge running Sherpa-ONNX, IndicTrans2, and Piper VITS locally via ONNX Runtime (~3s latency).",
+  "solarpro": "SolarPro (live at https://solarpro-app.in) is a production Flutter Android app (Firebase, Supabase) built by Aryan at RightAds Digital Pvt. Ltd. and sold to the client for ₹50K. It digitizes lead tracking, customer onboarding, payment verification, and workforce management across 4 user roles.",
+  "vaanisetu": "VaaniSetu (live at https://vaanisetubyteamekatra.netlify.app) is Aryan's SIH 2026 winning project (1st Prize out of 480 teams, Team EKATRA). As Sole Flutter Developer, Aryan built an offline Hindi–Santali voice bridge running Sherpa-ONNX, IndicTrans2, and Piper VITS locally via ONNX Runtime (~3s latency).",
   "krugerx": "KrugerX Browser is an AI-powered multi-platform browser ecosystem live at https://www.krugerx.tech. Features a Flutter client (Android, iOS, Windows, macOS, Linux, Web), an async FastAPI backend (Supabase PostgreSQL, Redis, Celery), and a multi-provider AI engine unifying OpenAI, Gemini, Claude, Groq, and local Ollama LLMs.",
   "pms": "The Enterprise Project Management System is a live project (https://www.procksi.in) where Aryan serves as Backend Team Lead & Developer. Built with FastAPI, PostgreSQL, Redis, Celery, WebSockets, and Docker, featuring role-based access control (RBAC) and async notifications.",
   "cab-i-net": "CAB-I-NET is Aryan's smart cab fare comparison aggregator. It compares fares from Uber, Ola, and Rapido in real-time. Live at cab-i-nit-2025.netlify.app",
@@ -70,8 +70,8 @@ Here is the official fact sheet about Aryan Singh Jadaun:
   3. Campus Ambassador at SmartED Innovations.
 - Flagship Résumé Projects:
   - Procksi (GLAPMS): Live at https://www.procksi.in — 954 students, ₹80K funded, React, FastAPI, PostgreSQL, Redis, Celery, WebSockets, Docker, Agentic AI.
-  - SolarPro: Commercial Flutter Android app sold for ₹50K — Flutter, Dart, Firebase, Supabase, 4 user roles.
-  - VaaniSetu: SIH 2026 Winner (1 of 480 teams) — Offline Hindi–Santali voice bridge running Sherpa-ONNX, IndicTrans2 & Piper VITS on-device via ONNX Runtime (~3s latency).
+  - SolarPro: Commercial Flutter Android app sold for ₹50K (Live: https://solarpro-app.in) — Flutter, Dart, Firebase, Supabase, 4 user roles.
+  - VaaniSetu: SIH 2026 Winner (1 of 480 teams, Live: https://vaanisetubyteamekatra.netlify.app) — Offline Hindi–Santali voice bridge running Sherpa-ONNX, IndicTrans2 & Piper VITS on-device via ONNX Runtime (~3s latency).
 - Other Notable Projects (40+ repos total):
   - KrugerX Browser: AI-powered multi-platform browser ecosystem & multi-AI engine (Live: https://www.krugerx.tech)
   - CareLink: Connected healthcare platform, 5 portals on AWS with 72 tests

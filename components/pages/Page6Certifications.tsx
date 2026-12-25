@@ -223,8 +223,8 @@ export default function Page6Certifications({ onNavigate }: { onNavigate?: (page
               <div className="grid grid-cols-2 md:grid-cols-3 gap-2">
                 {[
                   { name: "Procksi (GLAPMS)", host: "954 Students · procksi.in" },
-                  { name: "SolarPro", host: "₹50K Commercial Flutter App" },
-                  { name: "VaaniSetu", host: "SIH 2026 Winner · ONNX" },
+                  { name: "SolarPro", host: "₹50K App · solarpro-app.in" },
+                  { name: "VaaniSetu", host: "SIH Winner · Netlify Live" },
                   { name: "KrugerX Browser", host: "Multi-OS · krugerx.tech" },
                   { name: "CareLink", host: "AWS CloudFront · 5 Portals" },
                   { name: "CAB-I-NET", host: "Netlify Live" },
