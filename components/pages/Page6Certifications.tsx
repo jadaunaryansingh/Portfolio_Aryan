@@ -103,48 +103,6 @@ const certifications = [
     rotate: "1.5deg",
     color: "#b5361f", // NPTEL Red
     url: "/certifications/NPTEL_Management_Information_System.pdf"
-  },
-
-  // --- INDUSTRY JOB SIMULATIONS ---
-  {
-    id: "aws-solutions-architecture",
-    issuer: "AWS",
-    title: "Solutions Architecture Job Simulation",
-    year: "2025",
-    type: "AWS Simulation",
-    rotate: "-2deg",
-    color: "#ff9900", // AWS Orange
-    url: "https://www.theforage.com/completion-certificates/pmnMSL4QiQ9JCgE3W/kkE9HyeNcw6rwCRGw_pmnMSL4QiQ9JCgE3W_68cac84215c59647ef02f5fd_1760810464687_completion_certificate.pdf"
-  },
-  {
-    id: "deloitte-technology",
-    issuer: "Deloitte",
-    title: "Technology Job Simulation",
-    year: "2025",
-    type: "Deloitte Simulation",
-    rotate: "1.5deg",
-    color: "#86bc25", // Deloitte Green
-    url: "https://www.theforage.com/completion-certificates/9PBTqmSxAf6zZTseP/udmxiyHeqYQLkTPvf_9PBTqmSxAf6zZTseP_68cac84215c59647ef02f5fd_1765661730317_completion_certificate.pdf"
-  },
-  {
-    id: "deloitte-data-analytics",
-    issuer: "Deloitte",
-    title: "Data Analytics Job Simulation",
-    year: "2025",
-    type: "Deloitte Simulation",
-    rotate: "-1deg",
-    color: "#86bc25", // Deloitte Green
-    url: "https://www.theforage.com/completion-certificates/9PBTqmSxAf6zZTseP/io9DzWKe3PTsiS6GG_9PBTqmSxAf6zZTseP_68cac84215c59647ef02f5fd_1760376566680_completion_certificate.pdf"
-  },
-  {
-    id: "jp-morgan-se",
-    issuer: "J.P. Morgan Chase & Co.",
-    title: "Software Engineering Job Simulation",
-    year: "2025",
-    type: "J.P. Morgan Simulation",
-    rotate: "2deg",
-    color: "#111", // Black/Dark Gold
-    url: "https://www.theforage.com/completion-certificates/Sj7temL583QAYpHXD/E6McHJDKsQYh79moz_Sj7temL583QAYpHXD_68cac84215c59647ef02f5fd_1760377902225_completion_certificate.pdf"
   }
 ];
 
@@ -153,7 +111,6 @@ const achievements = [
   { label: "LinuxWorld Achievements", count: "3" },
   { label: "GLA University Internship", count: "1" },
   { label: "NPTEL Certifications", count: "1" },
-  { label: "Industry Job Simulations", count: "4" },
   { label: "Live Projects Deployed", count: "40+" },
 ];
 
@@ -245,7 +202,7 @@ export default function Page6Certifications({ onNavigate }: { onNavigate?: (page
           </motion.h2>
           <OrnateRule thick />
           <p className="label-text text-xs text-ink-faded mt-2">
-            OFFICIAL CREDENTIALS OF ARYAN SINGH JADAUN · GLA UNIVERSITY · MICROSOFT · NPTEL · AWS · DELOITTE · J.P. MORGAN
+            OFFICIAL CREDENTIALS OF ARYAN SINGH JADAUN · GLA UNIVERSITY · MICROSOFT · NPTEL · LINUXWORLD
           </p>
         </div>
 
@@ -310,7 +267,6 @@ export default function Page6Certifications({ onNavigate }: { onNavigate?: (page
               </p>
               <TimelineDot year="2024" event="LinuxWorld Informatics — System Administration & ML Internships" />
               <TimelineDot year="2025" event="Microsoft Credentials — Azure AI & Cloud Fundamentals Badges" />
-              <TimelineDot year="2025" event="Industry Simulations — AWS, Deloitte, J.P. Morgan Chase Simulations" />
               <TimelineDot year="2025" event="40+ Live AI & System Projects Deployed across GitHub, Render & Netlify" />
               <TimelineDot year="2026" event="GLA University Summer Internship — Built GLAPMS, AI-Based Project Management System (May–Jul 2026)" />
               <TimelineDot year="2026" event="NPTEL — Management Information System (Jul–Oct 2026, 80%)" />
