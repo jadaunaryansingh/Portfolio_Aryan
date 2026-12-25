@@ -7,6 +7,26 @@ import VintageStamp from "@/components/newspaper/VintageStamp";
 const certifications = [
   // --- MICROSOFT CERTIFICATIONS ---
   {
+    id: "fabric-data-engineer-associate",
+    issuer: "Microsoft",
+    title: "Fabric Data Engineer Associate (DP-700)",
+    year: "2026",
+    type: "Microsoft Certification",
+    rotate: "-1deg",
+    color: "#0078d4", // Azure Blue
+    url: "/certifications/Microsoft_Fabric_Data_Engineer_Associate_DP700.pdf"
+  },
+  {
+    id: "azure-data-fundamentals",
+    issuer: "Microsoft",
+    title: "Azure Data Fundamentals (DP-900)",
+    year: "2026",
+    type: "Microsoft Certification",
+    rotate: "1.5deg",
+    color: "#0078d4", // Azure Blue
+    url: "/certifications/Microsoft_Azure_Data_Fundamentals_DP900.jpg"
+  },
+  {
     id: "azure-ai-fundamentals",
     issuer: "Microsoft",
     title: "Azure AI Fundamentals (AI-900)",
@@ -129,7 +149,7 @@ const certifications = [
 ];
 
 const achievements = [
-  { label: "Microsoft Credentials", count: "2" },
+  { label: "Microsoft Credentials", count: "4" },
   { label: "LinuxWorld Achievements", count: "3" },
   { label: "GLA University Internship", count: "1" },
   { label: "NPTEL Certifications", count: "1" },
@@ -294,6 +314,7 @@ export default function Page6Certifications({ onNavigate }: { onNavigate?: (page
               <TimelineDot year="2025" event="40+ Live AI & System Projects Deployed across GitHub, Render & Netlify" />
               <TimelineDot year="2026" event="GLA University Summer Internship — Built GLAPMS, AI-Based Project Management System (May–Jul 2026)" />
               <TimelineDot year="2026" event="NPTEL — Management Information System (Jul–Oct 2026, 80%)" />
+              <TimelineDot year="2026" event="Microsoft Credentials — Azure Data Fundamentals (DP-900) & Fabric Data Engineer Associate (DP-700) (Dec 2026)" />
               <TimelineDot year="2028" event="B.Tech AIML Graduation — GLA University, Mathura" />
             </div>
 

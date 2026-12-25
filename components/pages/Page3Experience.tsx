@@ -8,20 +8,36 @@ import AdBlock from "@/components/newspaper/AdBlock";
 
 const internships = [
   {
-    role: "Backend Developer Intern",
-    company: "Zorvyn FinTech Pvt. Ltd.",
-    duration: "April 2026 - October 2026 (6 Months, ₹40,000 / Mo)",
-    summary: "Architected scalable backend infrastructure, JWT authentication, PostgreSQL database schemas, and microservices for financial engineering platform.",
+    role: "Full Stack Developer Intern",
+    company: "GLA University, Mathura · GLAPMS",
+    duration: "May 2026 - July 2026 (3 Months)",
+    summary: "Built and deployed GLAPMS, an AI-based academic Project Management System used live by 954 students at GLA University, securing ₹80K in university funding.",
     bullets: [
-      "Engineered high-performance REST APIs in Python & FastAPI, handling secure transactions and JWT token authentication.",
-      "Designed and deployed containerized Docker microservices integrated with PostgreSQL databases on AWS EC2.",
-      "Built production-ready API documentation, automated test suites, and rate-limiting middleware.",
-      "Offered INR 40,000/month stipend with official Pre-Placement Offer (PPO) evaluation track under CEO leadership."
+      "Built and deployed GLAPMS (React, FastAPI microservices), an AI-based Project Management Portal used by 954 students for 2nd and 3rd year project evaluation.",
+      "Secured ₹80,000 in university funding and shipped 4 role-based portals (Admin, Panel, Student, Mentor) within a single unified code repository.",
+      "Integrated an AI-powered GitHub Analytics Agent capable of analyzing entire repositories in depth within 2–3 minutes.",
+      "Engineered an automated 3-stage AI escalation agent leveraging Twilio voice calls and email notifications for academic milestone tracking."
     ],
-    color: "#3178C6", // Tech Blue accent
+    color: "#1f4e79", // University Blue accent
     hasOfferLetter: true,
-    docLabel: "OFFICIAL OFFER LETTER DOCUMENT",
-    offerLetterUrl: "/Offer_Letter_Aryan_Singh_Jadaun.pdf"
+    docLabel: "OFFICIAL INTERNSHIP COMPLETION CERTIFICATE",
+    offerLetterUrl: "/certifications/GLA_Summer_Internship_2026.pdf"
+  },
+  {
+    role: "Android App Developer Intern",
+    company: "RightAds Digital Pvt. Ltd.",
+    duration: "October 2026 - December 2026 (3 Months, Remote)",
+    summary: "Engineered SolarPro, a production Flutter Android application for end-to-end solar installation and service management, sold to the client for ₹50K.",
+    bullets: [
+      "Built SolarPro using Flutter, Dart, Firebase, and Supabase — a production Android application delivered and sold to the client for ₹50,000.",
+      "Digitized 4 core solar operations: lead tracking, customer onboarding, payment verification, and workforce management.",
+      "Designed workflows for 4 user roles (sales teams, laborers, owners, and customers) with live job tracking and service requests.",
+      "Implemented KEDL paperwork workflows, document uploads, and location-based tracking for field operations."
+    ],
+    color: "#2e7d32", // Android Green accent
+    hasOfferLetter: false,
+    docLabel: "",
+    offerLetterUrl: ""
   },
   {
     role: "Agentic AI & Cloud Intern",
